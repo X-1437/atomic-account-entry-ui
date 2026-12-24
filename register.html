@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>申请云盘账号 · ATOMIC</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="entry-page register-page">
+  <header class="brand-header" aria-label="ATOMIC 品牌区">
+    <a class="brand-crop" href="register.html" aria-label="ATOMIC 首页">
+      <span class="visually-hidden">ATOMIC</span>
+    </a>
+  </header>
+
+  <main class="entry-main">
+    <svg class="circuit-board" viewBox="0 0 1440 900" aria-hidden="true">
+      <g class="trace-lines">
+        <path d="M0 220H230L330 320H392"/><path d="M0 350H280L340 410H392"/>
+        <path d="M0 560H240L340 460H392"/><path d="M0 690H280L380 590H392"/>
+        <path d="M1440 220H1210L1110 320H1048"/><path d="M1440 350H1160L1100 410H1048"/>
+        <path d="M1440 560H1200L1100 460H1048"/><path d="M1440 690H1160L1060 590H1048"/>
+        <path d="M230 0V120L330 220"/><path d="M1210 0V120L1110 220"/>
+        <path d="M230 900V780L330 680"/><path d="M1210 900V780L1110 680"/>
+      </g>
+      <g class="trace-nodes">
+        <circle cx="230" cy="220" r="7"/><circle cx="280" cy="350" r="7"/><circle cx="240" cy="560" r="7"/>
+        <circle cx="1210" cy="220" r="7"/><circle cx="1160" cy="350" r="7"/><circle cx="1200" cy="560" r="7"/>
+        <circle class="node-hot" cx="330" cy="220" r="8"/><circle class="node-hot" cx="1110" cy="680" r="8"/>
+      </g>
+    </svg>
+
+    <section class="chip chip-register" aria-labelledby="register-title">
+      <span class="chip-orientation-dot" aria-hidden="true"></span>
+      <div class="chip-surface">
+        <div class="security-label"><span></span> IDENTITY ONBOARDING</div>
+        <div id="demo-mode" class="demo-mode"><span aria-hidden="true"></span>演示模式 · 暂未连接账号申请服务</div>
+        <h1 id="register-title">申请云盘账号</h1>
+        <p class="intro">使用企业邮箱提交申请，审批后通过邮件设置密码</p>
+
+        <div class="notice"><span aria-hidden="true">i</span><p>设密链接将发送至企业邮箱，并在 24 小时后失效。</p></div>
+
+        <form data-entry-form novalidate>
+          <div class="form-grid">
+            <div class="field-group">
+              <label for="uid">登录名</label>
+              <input id="uid" name="uid" type="text" autocomplete="username" placeholder="如 zhangsan" aria-describedby="uid-help uid-error">
+              <small id="uid-help">以小写字母开头，可使用数字、点、下划线和横线</small>
+              <p id="uid-error" class="field-error" data-field-error="uid"></p>
+            </div>
+            <div class="field-group">
+              <label for="name">姓名</label>
+              <input id="name" name="cn" type="text" autocomplete="name" placeholder="如 张三" aria-describedby="cn-error">
+              <p id="cn-error" class="field-error" data-field-error="cn"></p>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="email">企业邮箱</label>
+            <input id="email" name="mail" type="email" autocomplete="email" placeholder="name@atomicsh.com" aria-describedby="mail-help mail-error">
+            <small id="mail-help">仅接受 @atomicsh.com 企业邮箱</small>
+            <p id="mail-error" class="field-error" data-field-error="mail"></p>
+          </div>
+
+          <button class="primary-button" type="submit"><span data-button-label>提交申请</span><span aria-hidden="true">→</span></button>
+          <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+        </form>
+
+        <div class="page-switch">已有账号？<a href="login.html">前往云盘登录</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 ATOMIC · 仅供内部使用</footer>
+  <script type="module" src="/src/register.ts"></script>
+</body>
+</html>

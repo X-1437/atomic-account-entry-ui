@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录云盘 · ATOMIC</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="entry-page login-page">
+  <header class="brand-header" aria-label="ATOMIC 品牌区">
+    <a class="brand-crop" href="login.html" aria-label="ATOMIC 首页">
+      <span class="visually-hidden">ATOMIC</span>
+    </a>
+  </header>
+
+  <main class="entry-main">
+    <svg class="circuit-board" viewBox="0 0 1440 900" aria-hidden="true">
+      <g class="trace-lines">
+        <path d="M0 240H250L330 320H482"/><path d="M0 360H300L360 420H482"/>
+        <path d="M0 540H250L330 460H482"/><path d="M0 660H300L370 590H482"/>
+        <path d="M1440 240H1190L1110 320H958"/><path d="M1440 360H1140L1080 420H958"/>
+        <path d="M1440 540H1190L1110 460H958"/><path d="M1440 660H1140L1070 590H958"/>
+        <path d="M240 0V120L340 220"/><path d="M1200 0V120L1100 220"/>
+        <path d="M240 900V780L340 680"/><path d="M1200 900V780L1100 680"/>
+      </g>
+      <g class="trace-nodes">
+        <circle cx="250" cy="240" r="7"/><circle cx="300" cy="360" r="7"/><circle cx="250" cy="540" r="7"/>
+        <circle cx="1190" cy="240" r="7"/><circle cx="1140" cy="360" r="7"/><circle cx="1190" cy="540" r="7"/>
+        <circle class="node-hot" cx="340" cy="220" r="8"/><circle class="node-hot" cx="1100" cy="680" r="8"/>
+      </g>
+    </svg>
+
+    <section class="chip chip-login" aria-labelledby="login-title">
+      <span class="chip-orientation-dot" aria-hidden="true"></span>
+      <div class="chip-surface">
+        <div class="security-label"><span></span> SECURE ACCESS</div>
+        <div id="demo-mode" class="demo-mode"><span aria-hidden="true"></span>演示模式 · 暂未连接正式认证服务</div>
+        <h1 id="login-title">登录云盘</h1>
+        <p class="intro">使用公司账号访问文件与协作服务</p>
+
+        <form data-entry-form novalidate>
+          <label for="username">账号</label>
+          <div class="field-shell">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg>
+            <input id="username" name="user" type="text" autocomplete="username" placeholder="请输入公司账号" aria-describedby="username-error">
+          </div>
+          <p id="username-error" class="field-error" data-field-error="username"></p>
+
+          <div class="label-row"><label for="password">密码</label><a href="#demo-mode">忘记密码？</a></div>
+          <div class="field-shell">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5V10Zm7 4v3"/></svg>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" aria-describedby="password-error">
+          </div>
+          <p id="password-error" class="field-error" data-field-error="password"></p>
+
+          <label class="check-row"><input type="checkbox" name="remember"><span>在此设备上保持登录</span></label>
+          <button class="primary-button" type="submit"><span data-button-label>登录</span><span aria-hidden="true">→</span></button>
+          <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+        </form>
+
+        <div class="page-switch">首次使用？<a href="register.html">申请云盘账号</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 ATOMIC · 仅供内部使用</footer>
+  <script type="module" src="/src/login.ts"></script>
+</body>
+</html>
